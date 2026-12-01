@@ -1,21 +1,22 @@
 
-/*.log
-/*.csv
-/*.zip
-/*.tar.gz
-/*.tar
-/*.7z
-/*.rar
-/*.bak
-/*.tmp
-/*.swp
-/*.DS_Store
-/*.png
+# /*.log
+# /*.csv
+# /*.zip
+# /*.tar.gz
+# /*.tar
+# /*.7z
+# /*.rar
+# /*.bak
+# /*.tmp
+# /*.swp
+# /*.DS_Store
+# /*.png
+/*.mp4
 
 
-/region_pictures/
-/mcevm_signals/
-/demoImages/
-/archive/
-/.vscode/
-/.ipynb_checkpoints/
+# /region_pictures/
+# /mcevm_signals/
+# /demoImages/
+# /archive/
+# /.vscode/
+# /.ipynb_checkpoints/
